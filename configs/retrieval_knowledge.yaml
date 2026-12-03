@@ -1,0 +1,7 @@
+# Retrieval + knowledge injection
+defaults:
+  - default
+  - _self_
+
+knowledge:
+  enabled: true

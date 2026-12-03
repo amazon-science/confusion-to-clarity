@@ -1,0 +1,20 @@
+# Flipkart Products (3-level hierarchy: 27 L1 -> 116 L2 -> 351 L3 labels after filtering)
+#
+# Raw data setup:
+#   1. Download from HuggingFace: kenthua/flipkart-preprocessed
+#      (revision e5753f8347ad608c5024480a9c288fb43cbb2e0b; see README)
+#   2. Save to data/raw/flipkart/hf_dataset/ (datasets.save_to_disk)
+#   3. Run: python scripts/convert_dataset.py --config-name flipkart
+#
+# Query = product_name + description
+# 3-level hierarchy: c0_name (L1) -> c1_name (L2) -> c2_name (L3)
+# Filters to samples with at least 3 levels of hierarchy and labels with >= 3 samples.
+
+defaults:
+  - default
+  - _self_
+
+name: flipkart
+raw_dir: data/raw/flipkart
+output_dir: data/processed/flipkart
+source: "kenthua/flipkart-preprocessed (Kaggle PromptCloudHQ/flipkart-products)"

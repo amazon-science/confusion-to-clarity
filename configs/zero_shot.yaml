@@ -1,0 +1,10 @@
+# Zero-shot: all labels as candidates, without label descriptions
+defaults:
+  - default
+  - _self_
+
+retrieval:
+  enabled: false
+
+classifier:
+  include_descriptions: false

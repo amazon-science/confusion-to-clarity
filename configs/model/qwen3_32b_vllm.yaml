@@ -1,0 +1,16 @@
+# @package _global_
+# Qwen3-32B (open weights) served locally via vLLM.
+# Start with: vllm serve Qwen/Qwen3-32B --revision 9216db5781bf21249d130ec9da846c4624c16137 --host 127.0.0.1 --port 8000
+# generation_* below also routes knowledge generation to the same server. Label descriptions are
+# configured separately (configs/datasets/default.yaml, description.*; see README).
+model_name: qwen3_32b_vllm
+
+classifier:
+  provider: vllm
+  model_id: Qwen/Qwen3-32B
+  base_url: http://localhost:8000/v1
+
+knowledge:
+  generation_provider: vllm
+  generation_model_id: Qwen/Qwen3-32B
+  generation_base_url: http://localhost:8000/v1

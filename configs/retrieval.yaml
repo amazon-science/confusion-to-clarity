@@ -1,0 +1,4 @@
+# Retrieval: embed query, retrieve top-K candidates
+defaults:
+  - default
+  - _self_

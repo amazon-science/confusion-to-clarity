@@ -1,0 +1,19 @@
+# LEDGAR (Legal Contract Provisions from SEC/EDGAR)
+#
+# 100 flat provision-type labels, ~80K samples
+# Source: coastalcph/lex_glue (ledgar subset, revision c23fdff1a6bf74e0e1a71cb86f1e781d37da888c)
+# License: CC BY 4.0
+#
+# Setup:
+#   1. Save the HF dataset to data/raw/ledgar/hf_dataset/ (datasets.save_to_disk; see README)
+#   2. Run: python scripts/convert_dataset.py --config-name ledgar
+# Uses the native LexGLUE train/validation/test splits.
+
+defaults:
+  - default
+  - _self_
+
+name: ledgar
+raw_dir: data/raw/ledgar
+output_dir: data/processed/ledgar
+source: "coastalcph/lex_glue (ledgar)"

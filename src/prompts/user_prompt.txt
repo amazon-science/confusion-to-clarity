@@ -1,0 +1,12 @@
+{knowledge}
+{examples}
+Query:
+{query}
+
+Candidates:
+{candidates}
+
+Identify the query's central topic, then select the single best-matching label from the candidates above.
+
+Respond with ONLY this JSON (no other text):
+{{"task": "brief description of query topic", "label": "exact label from the candidates", "confidence": "high/medium/low"}}

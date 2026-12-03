@@ -1,0 +1,16 @@
+# Web of Science (WOS-46985)
+#
+# Raw data setup:
+#   1. Download WebOfScience.zip from Mendeley Data (doi:10.17632/9rw3vkcfy4.2)
+#   2. Extract so that data/raw/wos/ contains X.txt and Y.txt (from the WOS46985/ folder)
+#      and Meta-data/Data.xlsx
+#   3. Run: python scripts/convert_dataset.py --config-name wos
+
+defaults:
+  - default
+  - _self_
+
+name: wos
+raw_dir: data/raw/wos
+output_dir: data/processed/wos
+source: "Mendeley Data doi:10.17632/9rw3vkcfy4.2 (WOS-46985)"

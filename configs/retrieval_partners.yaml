@@ -1,0 +1,7 @@
+# Retrieval + confusion partners
+defaults:
+  - default
+  - _self_
+
+partners:
+  enabled: true

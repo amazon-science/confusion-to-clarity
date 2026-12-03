@@ -1,0 +1,24 @@
+This repository does not redistribute any dataset. Obtain the datasets below from their original
+sources (see README, "Data") before running scripts/convert_dataset.py. Licenses are as stated by
+each source.
+
+** Flipkart Products (preprocessed) -- https://huggingface.co/datasets/kenthua/flipkart-preprocessed
+   revision e5753f8347ad608c5024480a9c288fb43cbb2e0b
+   Derived from the Kaggle datasets "Flipkart E-commerce Dataset"
+   (https://www.kaggle.com/datasets/atharvjairath/flipkart-ecommerce-dataset) and
+   "Flipkart Products" by PromptCloud (https://www.kaggle.com/datasets/PromptCloudHQ/flipkart-products)
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   https://creativecommons.org/licenses/by-sa/4.0/
+
+** LEDGAR (via LexGLUE) -- https://huggingface.co/datasets/coastalcph/lex_glue (config "ledgar")
+   revision c23fdff1a6bf74e0e1a71cb86f1e781d37da888c
+   Tuggener et al., "LEDGAR: A Large-Scale Multi-label Corpus for Text Classification of Legal
+   Provisions in Contracts", LREC 2020; Chalkidis et al., "LexGLUE", ACL 2022.
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/
+
+** Web of Science (WOS-46985) -- https://data.mendeley.com/datasets/9rw3vkcfy4/2
+   (doi:10.17632/9rw3vkcfy4.2)
+   Kowsari et al., "HDLTex: Hierarchical Deep Learning for Text Classification", ICMLA 2017.
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   https://creativecommons.org/licenses/by/4.0/

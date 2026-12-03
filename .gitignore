@@ -1,0 +1,30 @@
+# Build output
+/build
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+.claude/
+.DS_Store
+
+# Data
+data/
+
+# Experiment outputs
+experiments/
+outputs/
+multirun/
+tmp/

@@ -1,0 +1,10 @@
+# Retrieval + confusion partners + knowledge injection (full method)
+defaults:
+  - default
+  - _self_
+
+partners:
+  enabled: true
+
+knowledge:
+  enabled: true

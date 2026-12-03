@@ -1,0 +1,10 @@
+# Few-shot: all labels as candidates + few-shot examples in prompt
+defaults:
+  - default
+  - _self_
+
+retrieval:
+  enabled: false
+
+few_shot:
+  enabled: true
